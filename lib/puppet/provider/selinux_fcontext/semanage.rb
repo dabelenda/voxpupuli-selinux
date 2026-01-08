@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+require "selinux"
+
 Puppet::Type.type(:selinux_fcontext).provide(:semanage) do
   desc 'Support managing SELinux custom fcontext definitions via semanage'
 
